@@ -36,7 +36,7 @@ To create build for deployment run:
 
 ## Building frontend 
 
-In order to build backend you need to position yourself inside of the `server` folder and then run:
+In order to build backend you need to position yourself inside of the `client` folder and then run:
 
 > `npm i`
 
